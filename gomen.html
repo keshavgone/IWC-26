@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+div{
+    height:100px;
+    width:100px;
+    border-radius:100px;
+    background-color: yellow;
+    border:2px solid green;
+    animation-name: animationx;
+    animation-duration: 5s;
+    animation-delay: 2s;
+    animation-direction: reverse;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    animation-fill-mode: ;
+}
+/*@keyframes anime {
+    from{
+        background-color: yellow;
+    transform: translateY(400px);}
+        to{
+            background-color: red;
+        }
+    }*/
+    @keyframes animationx{
+        0% {
+            background-color: yellow;
+            transform: translate(0px,0px);
+        }
+        25% {
+            background-color: red;
+            transform: translate(350px,500px);
+        }
+        50% {
+            background-color: aqua;
+            transform: translate(500px,0px);
+        }
+        75% { 
+            background-color: yellow;
+            transform: translate(0px,900x);
+        }
+        100% {
+            background-color: black;
+            transform: translate(0px,0px);
+        }
+    }
+
+
+    </style>
+</head>
+<body>
+    <div>this is div.</div>
+</body>
+</html>
